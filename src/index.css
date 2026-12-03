@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap");
+
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: "DM Sans", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Outfit", sans-serif;
+  }
+}
+
+/* Scenic 3D Flip Animation */
+
+.scenic-flip-card {
+  animation: scenicFlipIn 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: center;
+  backface-visibility: hidden;
+}
+
+.scenic-flip-card {
+  animation: scenicFlipIn 900ms;
+}
+html {
+  scroll-behavior: smooth;
+}
